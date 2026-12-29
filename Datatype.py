@@ -11,9 +11,9 @@ print=(num1)
 type=(num1)
 
 # 3.float
-m= 6.7
-print(m)
-type(m)
+float1= 6.7
+print(float1)
+type(float)
 
 # 4.boolean
 check1 = True
