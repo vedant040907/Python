@@ -31,7 +31,7 @@ print=(c1)
 type=(c1)
 
 #7. list
-l1=[1,2,4.5,true,]
+l1=[1,2,4.5,True,]
 print=(l1)
 type(l1)
 
