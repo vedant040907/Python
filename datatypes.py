@@ -34,7 +34,6 @@ li2=li1
 print(li2)
 li1=(33,4,5)
 print(li1)
-print(li2)
 
 #mutable
 
