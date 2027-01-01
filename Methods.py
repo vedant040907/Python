@@ -31,5 +31,6 @@ s3="red,yellow,green"
 ans=s3.split(",")
 print(ans)
 
-s4=["red", "yellow", "green"]
-print(" ",joins(s4))
+
+
+
