@@ -24,3 +24,4 @@ print(max(l1))
 print(len(l1))
 
 
+
